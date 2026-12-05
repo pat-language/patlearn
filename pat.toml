@@ -1,0 +1,11 @@
+[package]
+name = "patlearn"
+entry = "src/patlearn.pat"
+description = "machine learning in pat, after scikit-learn"
+
+# the pat commit patlearn is built and checked with
+[pat]
+commit = "3087bf1"
+
+[build]
+release = "true"

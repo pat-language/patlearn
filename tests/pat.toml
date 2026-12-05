@@ -1,0 +1,9 @@
+[package]
+name = "patlearn_tests"
+description = "patlearn's tests, against scikit-learn's reference values"
+
+[pat]
+commit = "3087bf1"
+
+[dependencies]
+patlearn = { path = "../src" }

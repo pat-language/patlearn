@@ -1,0 +1,1 @@
+{"engine": "scikit-learn", "rf_500": {"s": 0.595, "result": 0.976}, "gb_100": {"s": 2.78, "result": 0.001748}, "lasso_logistic": {"s": 134.259, "result": 113}, "lassocv": {"s": 3.464, "result": 0.00367917}, "cv_rf": {"s": 0.56, "result": 0.982}}

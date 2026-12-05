@@ -1,0 +1,1 @@
+{"engine": "patlearn", "rf_500": {"s": 0.795, "result": 0.976}, "gb_100": {"s": 6.181}, "lasso_logistic": {"s": 23.901, "result": 112}, "lassocv": {"s": 6.138, "result": 0.003679165408906791}, "cv_rf": {"s": 0.536, "result": 0.982}}
