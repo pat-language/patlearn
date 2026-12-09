@@ -5,7 +5,7 @@ description = "machine learning in pat, after scikit-learn"
 
 # the pat commit patlearn is built and checked with
 [pat]
-commit = "3afed9c"
+commit = "96f17a4"
 
 [build]
 release = "true"
