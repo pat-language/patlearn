@@ -4,7 +4,7 @@ entry = "bench.pat"
 description = "patlearn against scikit-learn: fit times on a microbiome table"
 
 [pat]
-commit = "96f17a4"
+commit = "d2c2378"
 
 [build]
 release = "true"

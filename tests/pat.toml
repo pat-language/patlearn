@@ -3,7 +3,7 @@ name = "patlearn_tests"
 description = "patlearn's tests, against scikit-learn's reference values"
 
 [pat]
-commit = "96f17a4"
+commit = "d2c2378"
 
 [dependencies]
 patlearn = { path = "../src" }
